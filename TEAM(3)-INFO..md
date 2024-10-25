@@ -1,4 +1,4 @@
-`<html xmlns:v="urn:schemas-microsoft-com:vml"
+<html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -653,7 +653,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -737,9 +737,9 @@ span.GramE
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -1058,4 +1058,4 @@ table.MsoTableGrid
 
 </body>
 
-</html>`
+</html>
