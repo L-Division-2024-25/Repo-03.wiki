@@ -39,5 +39,6 @@ THEREFORE, THE MOTOR SELECTED IS 45 RPM DC GEARED MOTOR WHICH PRODUCES A TORQUE 
                          
 ADAPTER SELECTION:                                               
                                                  
-POWER VALUE =2 * 5^* 1.2 = 12V                                                
+POWER VALUE =2 * 5^* 1.2 = 12V  
+                                                              
 BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.                      
