@@ -19,3 +19,6 @@
 ![ONSHAPE_02](https://github.com/user-attachments/assets/50a85d4f-bcbc-403c-a826-50d57a5eb499)
 
 ![ONSHAPE_03](https://github.com/user-attachments/assets/31bb23cc-b149-48a0-ab64-b9bde92433e8)
+
+![CICUITE_DIAGRAM](https://github.com/user-attachments/assets/bd85de1e-4890-4795-bffe-e8c32735250e)
+
