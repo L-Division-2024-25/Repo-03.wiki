@@ -16,12 +16,12 @@ Mass (m) = Volume × Density =49.0625* 1.185 =58.1391 g
 SECOND CYLINDER:                                        
 h=19 cm, r=1 cm, ρ=1.185                                               
 Volume of cylinder= πr²h =(3.14)(1)²(19) =59.6980 cm³                                                         
-Mass (m) = Volume × Density =59.6980 *1.185 =70.7421 g                                             
+Mass (m) = Volume × Density =59.6980 *  1.185 =70.7421 g                                             
                                                                         
 CYLINDER 3 :                                                    
 h=19 cm, r=1 cm, ρ=1.185                                                             
-Volume of cylinder= πr²h =(3.14)(1)²(19) =59.6980 cm³                                                                   
-Mass (m) = Volume × Density =59.6980 *1.185 =70.7421 g                                                
+Volume of cylinder= π r² h =(3.14)(1)²(19) =59.6980 cm³                                                                   
+Mass (m) = Volume × Density =59.6980 * 1.185 =70.7421 g                                                
                                                                     
 Total mass:                                                                     
 Total mass = 70.75 + 70.75 + 58.1 =199.6 g                                                  
@@ -30,7 +30,7 @@ Weight (W): W = m × g = F = 199.6 × 9.8 = 1956.1 N
 To calculate motor sizing and battery sizing                                      
 Weight = 1.9561 N F = W =mg =199.6 9.8 = 1956.1 N                                              
 coefficient of friction between nylon rod and paper is 0.5 .                                             
-Torque = Fr u = 1956.1 * 3.7 * 0.5 =3.6188 Ncm                                          
+Torque = F  *r * u = 1956.1 * 3.7 * 0.5 =3.6188 Ncm                                          
                                  
 Total Torque: Assuming a factor of 1.5 for additional load or safety margin:
 Total Torque = 3.6188 * 1.5= 5.4282 Ncm                                                  
