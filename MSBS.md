@@ -1,6 +1,9 @@
-MOTOR SIZING AND BATTERY SIZING                        
-CALCULATIONS:                       
-Formula used:                                                 
+MOTOR SIZING AND BATTERY SIZING     
+                                                      
+CALCULATIONS:                 
+                                                                                  
+Formula used:                   
+                                                                                           
 1.volume = length* breadth * height                                                                       
 2.mass = volume * density                                                                                
 3.force = mass * g                                                                   
