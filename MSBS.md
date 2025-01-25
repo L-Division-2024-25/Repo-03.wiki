@@ -35,10 +35,8 @@ Weight = 1.9561 N F = W =mg =199.6 9.8 = 1956.1 N
 coefficient of friction between nylon rod and paper is 0.5 .                                             
 Torque = F  *r * u = 1956.1 * 3.7 * 0.5 =3.6188 Ncm                                          
                                  
-Total Torque: 
-                              
+Total Torque:                             
 Assuming a factor of 1.5 for additional load or safety margin:                     
-
 Total Torque = 3.6188 * 1.5= 5.4282 Ncm                                                  
                                                   
 THEREFORE, THE MOTOR SELECTED IS 45 RPM DC GEARED MOTOR WHICH PRODUCES A TORQUE OF 5.42 Ncm INCLUDING FACTOR OF SAFETY.          
